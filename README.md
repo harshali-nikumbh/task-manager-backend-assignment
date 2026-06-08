@@ -10,6 +10,7 @@ A full-stack Task Manager application built using React, Node.js, Express.js, Mo
 * User Login
 * JWT Authentication
 * Protected Routes
+* Role-Based Access (User/Admin)
 * Create Tasks
 * Read Tasks
 * Update Tasks
@@ -33,11 +34,25 @@ A full-stack Task Manager application built using React, Node.js, Express.js, Mo
 * Axios
 * Vite
 
+## Project Structure
+
+backend/
+├── controllers/
+├── middleware/
+├── models/
+├── routes/
+├── config/
+
+frontend/
+├── src/
+├── public/
+
 ## Installation
 
 ### Backend
 
 ```bash
+cd backend
 npm install
 npm run dev
 ```
@@ -45,13 +60,28 @@ npm run dev
 ### Frontend
 
 ```bash
+cd frontend
 npm install
 npm run dev
 ```
 
+## Running the Application
+
+Frontend URL:
+
+```text
+http://localhost:5173
+```
+
+Backend URL:
+
+```text
+http://localhost:5000
+```
+
 ## Environment Variables
 
-Create a `.env` file:
+Create a `.env` file inside the backend folder:
 
 ```env
 MONGO_URI=your_mongodb_connection_string
@@ -80,3 +110,7 @@ PORT=5000
 * Redis can be added for caching.
 * Docker can be used for deployment.
 * Load balancing can be introduced for handling higher traffic.
+
+## Author
+
+Harshali Nikumbh
